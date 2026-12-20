@@ -1,4 +1,4 @@
-Run 2026-12-19T23:52:37+00:00
+Run 2026-12-20T09:17:13+00:00
 Lotto Max: results page gave 20 draws
 Lotto Max: 0 past draws missing (draw schedule); fetching up to 250
 Lotto Max: backfilled 0 draws
@@ -6,7 +6,7 @@ Lotto Max: 834 -> 834 draws saved
 Lotto 6/49: results page gave 20 draws
 Lotto 6/49: 0 past draws missing (draw schedule); fetching up to 250
 Lotto 6/49: backfilled 0 draws
-Lotto 6/49: 879 -> 879 draws saved
+Lotto 6/49: 879 -> 880 draws saved
 BC/49: results page gave 20 draws
 BC/49: no per-draw page link found; only keeping current draws
 BC/49: 33 -> 33 draws saved
