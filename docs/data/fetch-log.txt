@@ -1,4 +1,4 @@
-Run 2026-12-22T20:51:16+00:00
+Run 2026-12-23T01:21:23+00:00
 Lotto Max: results page gave 20 draws
 Lotto Max: 0 past draws missing (draw schedule); fetching up to 250
 Lotto Max: backfilled 0 draws
